@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Manar Fawzy 👋
 
-<!--
-**MANARFAWZY1/MANARFAWZY1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior frontend developer and final-year Computers & Information student at Nahda University (graduating 2027). I build responsive web interfaces with React, TypeScript, JavaScript and Tailwind CSS, and I'm looking for my first junior frontend role (Egypt or remote).
 
-Here are some ideas to get you started:
+## What I work with
+React · TypeScript · JavaScript (ES6+) · HTML · CSS · Tailwind CSS · Bootstrap · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **[COSMOS Space Dashboard](https://github.com/MANARFAWZY1/COSMOS---Space-Dashboard)** ([live](https://manarfawzy1.github.io/COSMOS---Space-Dashboard/)): NASA picture of the day with a date picker, upcoming rocket launches, and a planet explorer. Vanilla JS + Tailwind CSS.
+- **[Personal Portfolio](https://github.com/MANARFAWZY1/Personal-Portfolio-Active-)**: my responsive portfolio site. HTML, Tailwind CSS, JavaScript.
+- **[ContactHub](https://github.com/MANARFAWZY1/ContactHub-Smart-Contact-Managment)**: contact manager that saves to LocalStorage. HTML, CSS, Bootstrap, JavaScript.
+- **[Adasa](https://github.com/MANARFAWZY1/Adasa)**: my first React project.
+
+## Currently
+Going deeper into React and TypeScript through a frontend diploma, and building more projects.
+
+## Contact
+manarfawzy063@gmail.com · [LinkedIn](https://www.linkedin.com/in/manar-fawzy-bakry/)
