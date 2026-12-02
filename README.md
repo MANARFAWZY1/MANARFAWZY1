@@ -11,7 +11,7 @@ React, TypeScript, JavaScript (ES6+), HTML, CSS, Tailwind CSS, Bootstrap, Git
 ## Projects
 
 - **[COSMOS Space Dashboard](https://github.com/MANARFAWZY1/COSMOS---Space-Dashboard)** ([live](https://manarfawzy1.github.io/COSMOS---Space-Dashboard/)): NASA picture of the day with a date picker, upcoming rocket launches, and a planet explorer. Vanilla JS + Tailwind CSS.
-- **[Personal Portfolio](https://github.com/MANARFAWZY1/Personal-Portfolio-Active-)** ([live](https://manarfawzy1.github.io/Personal-Portfolio-Active-/)): my responsive portfolio site. HTML, Tailwind CSS, JavaScript.
+- **[Personal Portfolio](https://github.com/MANARFAWZY1/Personal-Portfolio-Active-)** ([live](https://manarfawzy1.github.io/Personal-Portfolio-Active-/)): a portfolio page built while practising HTML and Tailwind CSS.
 - **[ContactHub](https://github.com/MANARFAWZY1/ContactHub-Smart-Contact-Management)** ([live](https://manarfawzy1.github.io/ContactHub-Smart-Contact-Management/)): contact manager that saves to LocalStorage. HTML, CSS, Bootstrap, JavaScript.
 - **[Adasa](https://github.com/MANARFAWZY1/Adasa)** ([live](https://adasa-iota-one.vercel.app/)): Arabic photography blog, my first React project. React + Vite.
 
